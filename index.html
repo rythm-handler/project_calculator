@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CALCULATOR</title>
+    <!-- favicon -->
+    <link
+      rel="icon"
+      type="images/png"
+      href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTatHAqLUuTqQbi677ivCMXWB3T1qOHQcCArA&s"
+    />
+    <!-- font-awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- tailwindcss -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="flex justify-center items-center min-h-screen bg-gray-900">
+    <section class="bg-white p-6 border rounded-2xl shadow-lg">
+      <h1 class="font-bold text-3xl text-center mb-5">CALCULATOR</h1>
+
+      <!-- Display -->
+      <input
+        id="display"
+        type="text"
+        class="w-full border rounded-lg p-2 text-right mb-4 text-xl text-black"
+        placeholder=" "
+      />
+
+      <!-- Buttons -->
+      <div class="grid grid-cols-4 gap-3">
+        <button
+          id="seven"
+          onclick="displayNum(7)"
+          class="p-4 bg-gray-200 rounded-lg hover:bg-black hover:text-white"
+        >
+          <i class="fa-solid fa-7"></i>
+        </button>
+        <button
+          id="eight"
+          onclick="displayNum(8)"
+          class="p-4 bg-gray-200 rounded-lg hover:bg-black hover:text-white"
+        >
+          <i class="fa-solid fa-8"></i>
+        </button>
+        <button
+          id="nine"
+          onclick="displayNum(9)"
+          class="p-4 bg-gray-200 rounded-lg hover:bg-black hover:text-white"
+        >
+          <i class="fa-solid fa-9"></i>
+        </button>
+        <button
+          id="+"
+          onclick="displayNum('+')"
+          class="p-4 bg-blue-400 text-white rounded-lg hover:bg-blue-700 hover:text-white"
+        >
+         <i class="fa-solid fa-plus"></i>
+        </button>
+        <button
+          id="four"
+          onclick="displayNum(4)"
+          class="p-4 bg-gray-200 rounded-lg hover:bg-black hover:text-white"
+        >
+          <i class="fa-solid fa-4"></i>
+        </button>
+        <button
+          id="five"
+          onclick="displayNum(5)"
+          class="p-4 bg-gray-200 rounded-lg hover:bg-black hover:text-white"
+        >
+          <i class="fa-solid fa-5"></i>
+        </button>
+        <button
+          id="six"
+          onclick="displayNum(6)"
+          class="p-4 bg-gray-200 rounded-lg hover:bg-black hover:text-white"
+        >
+          <i class="fa-solid fa-6"></i>
+        </button>
+        <button
+          onclick="displayNum('-')"
+          class="p-4 bg-blue-400 text-white rounded-lg hover:bg-blue-700 hover:text-white"
+        >
+        <i class="fa-solid fa-minus"></i>
+        </button>
+        <button
+          id="one"
+          onclick="displayNum(1)"
+          class="p-4 bg-gray-200 rounded-lg hover:bg-black hover:text-white"
+        >
+          <i class="fa-solid fa-1"></i>
+        </button>
+        <button
+          id="two"
+          onclick="displayNum(2)"
+          class="p-4 bg-gray-200 rounded-lg hover:bg-black hover:text-white"
+        >
+          <i class="fa-solid fa-2"></i>
+        </button>
+        <button
+          id="three"
+          onclick="displayNum(3)"
+          class="p-4 bg-gray-200 rounded-lg hover:bg-black hover:text-white"
+        >
+          <i class="fa-solid fa-3"></i>
+        </button>
+        <button
+          onclick="displayNum('*')"
+          class="p-4 bg-blue-400 text-white rounded-lg hover:bg-blue-700 hover:text-white"
+        >
+         <i class="fa-solid fa-xmark"></i>
+        </button>
+        <button
+          id="singleZero"
+          onclick="displayNum(0)"
+          class="p-4 bg-gray-200 rounded-lg hover:bg-black hover:text-white"
+        >
+          <i class="fa-solid fa-0"></i>
+        </button>
+        <button
+          id="doubleZero"
+          onclick="displayNum('00')"
+          class="p-4 bg-gray-200 font-bold text-xl rounded-lg hover:bg-black hover:text-white"
+        >
+          00
+        </button>
+        <button
+          onclick="displayNum('.')"
+          class="p-4 bg-gray-200 font-bold text-xl rounded-lg hover:bg-black hover:text-white"
+        >
+          .
+        </button>
+        <button
+          onclick="displayNum('/')"
+          class="p-4 bg-blue-400 text-white rounded-lg hover:bg-blue-700 hover:text-white"
+        >
+        <i class="fa-solid fa-divide"></i>
+        </button>
+        <button
+          onclick="clearBox()"
+          class="p-4 bg-red-400 text-white font-bold text-xl rounded-lg hover:bg-red-700 hover:text-black"
+        >
+          AC
+        </button>
+        <button
+          onclick="removelastitem()"
+          class="p-4 bg-gray-200 rounded-lg hover:bg-black hover:text-white"
+        >
+          <i class="fa-solid fa-delete-left"></i>
+        </button>
+        <button
+          onclick="evaluateExp()"
+          class="p-4 bg-green-400 text-white rounded-lg col-span-2 hover:bg-green-500 hover:text-black"
+        >
+         <i class="fa-solid fa-equals"></i>
+        </button>
+      </div>
+    </section>
+    <script src="./script.js"></script>
+  </body>
+</html>
